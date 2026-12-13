@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "مصاريف بيتي",
+    "slug": "masareef-beity",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.omar.masareefbeity",
+      "versionCode": 1,
+      "permissions": [
+        "RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "اسمح لمصاريف بيتي باستخدام الميكروفون لتسجيل المصروفات بالصوت.",
+          "speechRecognitionPermission": "اسمح لمصاريف بيتي بتحويل كلامك إلى نص."
+        }
+      ]
+    ]
+  }
+}
